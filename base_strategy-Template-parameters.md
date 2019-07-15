@@ -19,3 +19,7 @@ The number of lots will be calculated to loss % of equity in case the stop will 
 ### % of equity
 
 The number of lots will be calculated to use % of equity (usable margin).
+
+## Start/Stop Time for Trading
+
+Parameters for limiting trading activity during the day. No actions will be performed outside of this time range. You can use the same time value or 00:00:00 and 24:00:00 to disabled it.
