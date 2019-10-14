@@ -1,5 +1,3 @@
-# base_strategy Template parameters
-
 ## Account type
 
 There are three types:
