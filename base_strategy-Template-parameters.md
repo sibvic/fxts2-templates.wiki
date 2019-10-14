@@ -1,4 +1,4 @@
-#base_strategy Template parameters
+# base_strategy Template parameters
 
 ## Account type
 
