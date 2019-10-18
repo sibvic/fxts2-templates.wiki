@@ -66,9 +66,25 @@ The number of lots will be calculated to use % of equity (usable margin).
 
 ## Trailing Limit
 
+### Off
+
+Trailing limit disabled
+
+### Favorable
+
+Moves limit up for long/buy positions, vice versa for short/sell.
+
+### Unfavorable
+
+Moves limit down for long/buy positions, vice versa for short/sell
+
 ## Trailing Limit Trigger in Pips
 
+The trailing will start after specified amount of profit will be reached.
+
 ## Trailing Limit Step in Pips
+
+Step of the trailing limit movement.
 
 ## Use Breakeven
 
